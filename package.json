@@ -40,5 +40,8 @@
         "nextflow.nextflow",
         "onnovalkering.vscode-singularity",
         "redhat.vscode-yaml"
-    ]
+    ],
+    "devDependencies": {
+        "prettier": "^3.10.3"
+    }
 }
